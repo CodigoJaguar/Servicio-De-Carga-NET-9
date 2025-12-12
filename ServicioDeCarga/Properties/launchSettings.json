@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ServicioDeCarga": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
